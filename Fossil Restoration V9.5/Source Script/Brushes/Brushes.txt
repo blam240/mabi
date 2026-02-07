@@ -1,0 +1,32 @@
+These does nothing, do not worry about them.
+
+===What are they for?===
+
+These brushes are for the final version.
+
+Seeing as removing so many dirt still only resolves in "Mostly Restored",
+I released these brushes for people to use in their Image Editting software.
+
+Take a screenshot of the macro's 'After painted' image and take out the 200x200
+fossil window (Not including the interface).
+
+Import the macro's after painted screenshot into your Image Editting software.
+
+Import the brush that you're going to use to edit.
+They are in PNG to keep transparency.
+Zoom in very close to the fossils.
+Move the brushes to where you want the dirt to be remove and find the X, Y Coords.
+of where the "RED" pixel is at.
+
+After the coordinates are found,
+add this under the appropriate method in the source script.
+
+ MouseMove,FoundX+ (X Coordinate Here),FoundY+ (Y Coordinate Here)
+ Sleep, 70
+ Click
+ Sleep, 90
+
+Occasionaly if you damged the fossil when you think you didn't get too close,
+you will still have to move the coordinate a pixel away depending where it was hit.
+
+~Dark_Force9999 of Lemu Faucet~

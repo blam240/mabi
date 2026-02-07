@@ -1,0 +1,4 @@
+put propdb in AppData\Local\MabiPro\data\db
+put map in AppData\Local\MabiPro\data\gfx\gui
+walk over the circles
+interface color - electric gray

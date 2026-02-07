@@ -1,0 +1,5 @@
+This project depends on Qt 5 which is licensed under LGPLv3.
+You can find whole text of LGPLv3 in LGPLv3.txt file.
+Qt 5 also depends other many 3rdparty libraries.
+You can find informations about those libraries at below page:
+https://doc.qt.io/qt-5/licenses-used-in-qt.html

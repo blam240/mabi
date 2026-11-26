@@ -1,0 +1,22 @@
+{
+  "files.exclude": {
+    "**/*.exe": true,
+    "**/*.dll": true,
+    "dist": true,
+    "logs": true,
+    "captures": true
+  },
+  "search.exclude": {
+    "**/*.exe": true,
+    "dist": true,
+    "logs": true,
+    "captures": true,
+    "lib/*.dll": true
+  },
+  "files.watcherExclude": {
+    "**/logs/**": true,
+    "**/captures/**": true,
+    "**/dist/**": true,
+    "**/*.exe": true
+  }
+}

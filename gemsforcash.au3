@@ -21,7 +21,7 @@ Global $sign = 1
 Global $Wait = False
 Global $aTimes[5] = [1.1, 1, 1.12, 1.14, 1.15]
 Global $Counter = False
-AdlibRegister("Buff1", 100000)
+AdlibRegister("Buff1", 80000)
 AdlibRegister("Buff2", 100000)
 
 Func Buff1()
@@ -82,35 +82,14 @@ Sleep(Random($min, $max) * 100)
 
 if ($Counter == 15) Then
 $Counter = 0
-   For $i = 8 To 1 Step -1
-$search = _ImageSearch("gem.png", 1, $x1, $y1, 110)
-
-If $search = 1 Then
-
-MouseClick("left", $x1, $y1)
-Sleep(Random($min, $max) * 500)
-EndIf
-
-$search = _ImageSearch("nails.png", 1, $x1, $y1, 120)
-
-If $search = 1 Then
-
-MouseClick("left", $x1, $y1)
-Sleep(Random($min, $max) * 500)
-EndIf
-
+   For $i = 5 To 1 Step -1
+		Send("{NUMPAD3}")
+		Sleep(Random($min, $max) * 200)
 Next
 
 Send("{ALTUP}")
-
-$search = _ImageSearch("claimnow.png", 1, $x1, $y1, 100)
-
-If $search = 1 Then
-MouseClick("left", $x1, $y1)
-EndIf
-
+Sleep(Random($min, $max) * 200)
 MouseMove(@DesktopWidth / 1.8, @DesktopHeight / 1.8, 120)
-
 EndIf
 
 #CS $search = _ImageSearch("bluegem.png", 1, $x1, $y1, 100)

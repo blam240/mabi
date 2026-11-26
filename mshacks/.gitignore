@@ -1,0 +1,12 @@
+# run artifacts
+logs/
+captures/
+
+# build output
+dist/
+*.exe
+*.log
+
+# OS junk
+Thumbs.db
+desktop.ini

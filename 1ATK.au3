@@ -6,10 +6,9 @@ Local $hDLL = DllOpen("user32.dll")
 
 #RequireAdmin
 
-HotKeySet("{/}", "Terminate")
-HotKeySet("-", "Terminate")
-HotKeySet("+{/}", "Terminate")
-HotKeySet("{`}", "TogglePause")
+HotKeySet("{NUMPAD7}", "Terminate")
+HotKeySet("{NUMPAD8}", "TogglePause")
+
 Global $g_bPaused = False
 
 global $y1 = 0, $x1 = 0
@@ -37,10 +36,10 @@ while(1)
 
 $min = 1
 $max = 1.5
-Send("{x down}")
-Sleep(Random($min, $max) * 1500)
-MouseClick("left")
-
+If _IsPressed("46", $hDLL) Then
+Sleep(Random($min, $max) * 500)
+   Send("{3}")
+EndIf
 WEnd
 
 Func Location()

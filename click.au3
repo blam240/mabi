@@ -36,9 +36,19 @@ EndFunc
 
 while(1)
 
-$min = 1
-$max = 1.5
-Sleep(Random($min, $max) * 1500)
+    ; Random base delay (wider + uneven)
+    Local $min = Random(0.8, 1.3)
+    Local $max = Random(1.4, 2.2)
+    Sleep(Random($min, $max) * 500)
+
+    ; Small micro delay (human hesitation)
+    Sleep(Random(50, 200))
+
+	    ; Occasional longer pause (human behavior)
+    If Random(1, 100, 1) < 10 Then
+        Sleep(Random(2000, 5000))
+    EndIf
+
 MouseClick("left")
 
 WEnd
